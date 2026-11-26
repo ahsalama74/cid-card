@@ -8,7 +8,7 @@
 */
 window.CARD_CONFIG = {
   name: "Ahmed Salama",
-  title: "Technology and Digital Transformation Expert",
+  title: "Digital Transformation Expert",
   company: "CID Consulting",
   location: "Cairo, Egypt",
 
